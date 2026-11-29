@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:ViewModels"
+             x:Class="Views.WelcomePage"
+             x:DataType="vm:WelcomeViewModel"
+             Title="{Binding Title}">
+
+    <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+        <Label Text="ברוכים הבאים"
+               FontSize="30"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+
+        <Label Text="בחרו את המחשבון שבו תרצו להשתמש"
+               FontSize="18"
+               HorizontalOptions="Center" />
+
+        <Button Text="מחשבון גיל"
+                Command="{Binding NavigateToCalcAgeCommand}" />
+
+        <Button Text="מחשבון מתמטיקה"
+                Command="{Binding NavigateToCalculatorCommand}" />
+
+        <Button Text="המרת מטבעות"
+                Command="{Binding NavigateToCurrencyCommand}" />
+    </VerticalStackLayout>
+</ContentPage>

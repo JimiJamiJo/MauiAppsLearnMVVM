@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:ViewModels"
+             x:Class="Views.CurrencyConverterPage"
+             x:DataType="vm:CurrencyConverterViewModel"
+             Title="{Binding Title}">
+
+    <VerticalStackLayout Padding="30" Spacing="18" VerticalOptions="Center">
+        <Label Text="המרת שקלים למטבע זר"
+               FontSize="26"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+
+        <Entry Text="{Binding ShekelsAmount}"
+               Placeholder="הכנס סכום בשקלים"
+               Keyboard="Numeric" />
+
+        <Label Text="בחר מטבע להמרה:" FontSize="16" />
+        <Picker ItemsSource="{Binding Currencies}"
+                SelectedItem="{Binding SelectedCurrency}"
+                Title="בחר מטבע" />
+
+        <Button Text="המר" Command="{Binding ConvertCommand}" />
+
+        <Label Text="{Binding Result}"
+               FontSize="20"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+
+        <Label Text="שערי המרה לדוגמה: דולר 3.70 ₪, אירו 4.00 ₪, ליש״ט 4.70 ₪."
+               FontSize="12"
+               HorizontalTextAlignment="Center" />
+    </VerticalStackLayout>
+</ContentPage>
