@@ -68,7 +68,7 @@ namespace ViewModels
 
             if (!firstIsValid || !secondIsValid)
             {
-                await ShowAlertAsync("קלט לא תקין", "אנא הכנס מספרים תקינים בשתי התיבות", "אישור");
+                await ShowAlertAsync("קלט לא תקין", "הכנס מספרים תקינים בשתי התיבות", "אישור");
                 return;
             }
 
